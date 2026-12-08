@@ -12,7 +12,7 @@ DECLARE @databaseName NVARCHAR(10) = '';
 WHILE @i <= 14
 BEGIN
 	set @userName = 'user' + CAST(@i AS nvarchar(2));
-	set @databaseName = 'Bs' + CAST(@i AS nvarchar(2));
+	set @databaseName = 'BD' + CAST(@i AS nvarchar(2));
 	set @pswdRandom = LEFT(CONVERT(NVARCHAR(100), NEWID()), 5);
 	EXEC('CREATE DATABASE ' + @databaseName);
 	INSERT INTO Users values(@userName, @pswdRandom);
